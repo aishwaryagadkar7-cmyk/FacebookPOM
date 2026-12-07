@@ -1,6 +1,6 @@
 package GitBash;
 
-public class GitHub {
+public class Practice {
 public static void main (String [] args) {
 	System.out.println("Hello Software Tester");
 }
