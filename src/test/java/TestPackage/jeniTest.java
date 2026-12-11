@@ -8,7 +8,7 @@ public class jeniTest{
 	@Test
 	public void login(){
 	
-		System.out.println("Jenkins Automtion Test Executed Successfully");
+		System.out.println("Poll SCM Automatic Build Testing");
 	}
 	
 }
